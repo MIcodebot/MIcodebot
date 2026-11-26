@@ -1,4 +1,4 @@
-# Olá! Eu sou o MIcodebot 👋
+# Olá! Eu sou a Mileny 👋
 
 Desenvolvedor **Python e Web**, estudante de **Ciência de Dados e IA** e fundador da **PoncianoTech**, onde crio sites institucionais para pequenos negócios e profissionais liberais.
 
