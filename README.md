@@ -1,6 +1,6 @@
 # Olá! Eu sou a Mileny 👋
 
-Desenvolvedor **Python e Web**, estudante de **Ciência de Dados e IA** e fundador da **PoncianoTech**, onde crio sites institucionais para pequenos negócios e profissionais liberais.
+Desenvolvedora e estudante de **Ciência de Dados e IA** e fundador da **PoncianoTech**, onde atuo como developer full stack e data scientist&IA para micro/medio empresas e profissionais liberais.
 
 ## 💼 O que eu faço
 
